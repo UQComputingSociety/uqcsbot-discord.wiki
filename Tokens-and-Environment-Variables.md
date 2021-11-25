@@ -1,0 +1,21 @@
+Here is the full list of tokens and environment variables being used in UQCSbot
+
+## Core Bot Functionality
+
+These are required for the bot to function properly in production.
+
+### DISCORD_BOT_TOKEN
+
+The token to authenticate the bot with Discord. This can be acquired through the UQCS Discord or you can setup your own bot within the [Discord Developer Portal](https://discord.com/developers).
+
+### POSTGRES_URI_BOT
+
+A URI with username and password to connect to a PostgreSQL database for the bot to use. If none is given, the bot will default to an in memory SQLite database, only recommended if you're not working on commands that need the database.
+
+## Cog Specific Functionality
+
+These are more specific for some command functionality, and may need to be refreshed periodically. 
+
+### AOC_SESSION_ID
+
+A user's session id for the Advent of Code cog. The session id expires after 30 days of being generated. To generate a session id, you'll need an account that has access to the UQCS Leaderboard (the UQCS Google Account is used for production). To grab this, log into Advent of Code, open developer tools in your browser (F12), navigate to the Application Tab (Chromium) or Storage Tab (Firefox), and find the session cookie value.
