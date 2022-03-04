@@ -19,3 +19,7 @@ These are more specific for some command functionality, and may need to be refre
 ### AOC_SESSION_ID
 
 A user's session id for the Advent of Code cog. The session id expires after 30 days of being generated. To generate a session id, you'll need an account that has access to the UQCS Leaderboard (the UQCS Google Account is used for production). To grab this, log into Advent of Code, open developer tools in your browser (F12), navigate to the Application Tab (Chromium) or Storage Tab (Firefox), and find the session cookie value.
+
+### MC_RCON_ADDRESS MC_RCON_PORT MC_RCON_PASSWORD
+
+These are for connecting to and managing a UQCS run Minecraft server. These values correspond to the address, port, and password for connecting through RCON to the server. These need to be configured within the `server.properties` of a Minecraft server for these to work.
