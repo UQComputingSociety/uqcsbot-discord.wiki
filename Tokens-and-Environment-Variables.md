@@ -24,6 +24,8 @@ A user's session id for the Advent of Code cog. The session id expires after 30 
 
 These are for connecting to and managing a UQCS run Minecraft server. These values correspond to the address, port, and password for connecting through RCON to the server. These need to be configured within the `server.properties` of a Minecraft server for these to work.
 
-### SB_BASE_THRESHOLD SB_BIG_THRESHOLD
+### SB_BASE_THRESHOLD SB_BIG_THRESHOLD SB_RATELIMIT
 
 The thresholds for the Starboard. Base threshold is the number of emoji reacts that are needed to get a message *sent* to the starboard, while big threshold is the number of emoji reacts that are needed to get a message *pinned* in the starboard.
+
+The ratelimit is the number of seconds after being sent/pinned that a message has to wait before it can be sent/pinned again. This prevents react/unreact spam turning into mass sending/deletion/pinning of messages in the starboard.
