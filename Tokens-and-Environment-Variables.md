@@ -12,6 +12,14 @@ The token to authenticate the bot with Discord. This can be acquired through the
 
 A URI with username and password to connect to a PostgreSQL database for the bot to use. If none is given, the bot will default to an in memory SQLite database, only recommended if you're not working on commands that need the database.
 
+Examples of valid URIs:
+| URI | Functionality |
+| --- | ------------- |
+| `sqlite:///` | Will run as an in memory database and is equivalent to when you don't define it. If you don't need a database, this will be fine. |
+| `sqlite:///test.db` | Will run with the SQLite database in the file `test.db`. Useful if you need some basic database functionality. |
+| `postgresql://uqcsbot:uqcsbot@database:5432/uqcsbot` | The Postgres URI for if you're running the bot under Docker. This is to simulate how the bot runs in production. |
+
+
 ## Cog Specific Functionality
 
 These are more specific for some command functionality, and may need to be refreshed periodically. 
