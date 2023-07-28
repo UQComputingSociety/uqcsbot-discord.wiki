@@ -15,7 +15,7 @@ or
 python3 --version
 ```
 
-You will also need `pip`. Usually this is installed with python, but can be installed separately (see [here](https://pip.pypa.io/en/stable/installation/). To check if you have pip, run:
+You will also need `pip`. Usually this is installed with python, but can be installed separately (see [here](https://pip.pypa.io/en/stable/installation/)). To check if you have pip, run:
 ```sh
 pip --version
 ```
