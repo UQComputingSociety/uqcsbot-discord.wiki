@@ -15,6 +15,11 @@ or
 python3 --version
 ```
 
+You will also need `pip`. Usually this is installed with python, but can be installed separately (see [here](https://pip.pypa.io/en/stable/installation/). To check if you have pip, run:
+```sh
+pip --version
+```
+
 ### Getting a Bot Token (First Time Only)
 
 In order to run a test instance of UQCSbot, you will need to get a bot token through discord.
