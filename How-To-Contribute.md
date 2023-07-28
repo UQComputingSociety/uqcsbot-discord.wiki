@@ -60,7 +60,7 @@ poetry install
 
 ### Setting Up The Environment (First Time Only)
 
-1) Copy the `.env.example` to a new file called `.env`. This file will contain all environment variables. We will only fill in the required details, but more information can be found [here](https://github.com/UQComputingSociety/uqcsbot-discord/wiki/Tokens-and-Environment-Variables).
+1) Copy the `.env.example` to a new file called `.env`. This file will contain all environment variables. We will only fill in the required variables for running the bot, as the others relate to specific parts of the bot (e.g. starboard or the minecraft server). If you do need more information about the environment variables, it can can be found [here](https://github.com/UQComputingSociety/uqcsbot-discord/wiki/Tokens-and-Environment-Variables).
 
 2) Enter the following:
 
