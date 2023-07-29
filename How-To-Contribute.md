@@ -44,7 +44,9 @@ In order to run a test instance of UQCSbot, you will need to get a bot token thr
 
 7) To get your bot token, go back to the developer portal go to "Bot" and click "Reset Token". This will provide you with your bot's token.
 
-8) Whilst not necessary, it is also good to enable Developer Mode on your discord account to be able to copy message and server IDs when needed. This is done through the Discord application, under "App Settings" > "Advanced" > "Developer Mode".
+8) In the Bot section of the developer portal, scroll down and enable all "Privileged Gateway Intents".
+
+9) Whilst not necessary, it is also good to enable Developer Mode on your discord account to be able to copy message and server IDs when needed. This is done through the Discord application, under "App Settings" > "Advanced" > "Developer Mode".
 
 ### Downloading UQCSbot & Related Tools (First Time Only)
 
@@ -66,7 +68,7 @@ poetry install
 
     1) The Discord bot token from [Discord Developer Portal](https://discord.com/developers/applications) (see above) after `DISCORD_BOT_TOKEN=`.
 
-    2) The server ID of the testing server you are using after `SERVER_ID`. If you have developer mode activated on your discord account (see `Getting a Bot Token` step 8 above), you can get this right clicking on a server icon and choosing "Copy Server ID".
+    2) The server ID of the testing server you are using after `SERVER_ID`. If you have developer mode activated on your discord account (see `Getting a Bot Token` step 9 above), you can get this right clicking on a server icon and choosing "Copy Server ID".
 
 ### Running UQCSbot
 
