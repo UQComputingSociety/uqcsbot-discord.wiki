@@ -26,7 +26,7 @@ These are more specific for some command functionality, and may need to be refre
 
 ### AOC_SESSION_ID
 
-A user's session id for the Advent of Code cog. The session id expires after 30 days of being generated. To generate a session id, you'll need an account that has access to the UQCS Leaderboard (the UQCS Google Account is used for production). To grab this, log into Advent of Code, open developer tools in your browser (F12), navigate to the Application Tab (Chromium) or Storage Tab (Firefox), and find the session cookie value.
+A user's session id for the Advent of Code cog. The session id expires after 30 days of being generated (at least according to the AOC website; it appears to last longer than this in practise). To generate a session id, you'll need an account that has access to the UQCS Leaderboard (the UQCS Google Account is used for production). To grab this, log into Advent of Code, open developer tools in your browser (F12), navigate to the Application Tab (Chromium) or Storage Tab (Firefox), and find the session cookie value.
 
 ### HACKATHON_START_TIME HACKATHON_END_TIME
 
