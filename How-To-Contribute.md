@@ -1,7 +1,3 @@
-**Note that this is a stub. More work is needed for this article. See the readme for the current instructions and further links to resources.**
-
-# How To Contribute
-
 The following provides a rough guide on how to build a test copy of the bot and contribute to the source code. If you're stuck at any step, need some help or unsure of any of these instructions, please ask on the UQCS Discord. The infra team are more than happy to help and is always excited to see new contributors!
 
 ## Building & Running UQCSbot Locally
