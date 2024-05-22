@@ -1,4 +1,4 @@
-The following provides a rough guide on how to build a test copy of the bot and contribute to the source code. If you're stuck at any step, need some help or unsure of any of these instructions, please ask on the UQCS Discord. The infra team are more than happy to help and is always excited to see new contributors!
+The following provides a rough guide on how to build a test copy of the bot and contribute to the source code. If you're stuck at any step, need some help or unsure of any of these instructions, please ask on the [UQCS Discord](https://discord.uqcs.org/). The infra team are more than happy to help and are always excited to see new contributors!
 
 ## Building & Running UQCSbot Locally
 
@@ -76,9 +76,9 @@ The bot should be active in the server that it is connected to.
 
 2) To shut down the bot, press `CTRL-C`.
 
-## Contributing To UQCSbot
+## Contributing Code To UQCSbot
 
-The following steps will help you contribute to UQCSbot. The following steps require [git](https://git-scm.com/downloads). If you feel confident with git, the sections of importance are "Formatting Code", "Running Automated Tests", "Static Type Checking".
+The following steps will help you contribute new code to UQCSbot. The following steps require [git](https://git-scm.com/downloads). If you feel confident with git, the sections of importance are "Formatting Code", "Running Automated Tests", "Static Type Checking".
 
 ### Creating A New Fork
 
